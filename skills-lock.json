@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "screen-reader-testing": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "computedHash": "efdfeda75a3af73de258b863af337d821179fbc353107458d35a9562c8d37166"
+    }
+  }
+}

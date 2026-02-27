@@ -1,0 +1,31 @@
+# Dependencies
+node_modules
+
+# Build and test outputs
+target/
+mochawesome-report/
+test-results.json
+*.log
+
+# Generated artifacts (recreated by tests or debug scripts)
+screenshots/
+element_dumps/
+
+# Axon (Python 3.12 venv + index)
+.venv-axon/
+.axon/
+
+# Local env (if added later)
+.env
+.env.local
+
+# IDE / editor (optional: remove these lines if you want to share project config)
+# .cursor/
+# .vscode/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db

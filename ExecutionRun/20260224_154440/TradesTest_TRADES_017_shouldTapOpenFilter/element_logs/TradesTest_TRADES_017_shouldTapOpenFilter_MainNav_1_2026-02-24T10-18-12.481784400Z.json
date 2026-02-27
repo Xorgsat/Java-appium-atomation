@@ -1,0 +1,313 @@
+{
+  "testName": "TradesTest_TRADES_017_shouldTapOpenFilter",
+  "screenName": "MainNav",
+  "timestamp": "2026-02-24T10-18-12.481784400Z",
+  "elements": [
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "main_screen",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "trade_screen",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Trade Recommendations&#10;Tab 1 of 2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Trade Alerts&#10;4&#10;Tab 2 of 2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "90%, 90%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "EditText",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Filters&#10;2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "All",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Open",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Closed",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Relevant",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Recent",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Trades&#10;Tab 1 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Trending&#10;Tab 2 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "News&#10;Tab 3 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Opinions&#10;Tab 4 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Advisors&#10;Tab 5 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "testName": "TradesTest_TRADES_034_verifyTimeSincePosting",
+  "screenName": "UNKNOWN_SCREEN",
+  "timestamp": "2026-02-24T10-31-09.406566200Z",
+  "elements": [
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Filters",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Instrument Type",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Stock",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Stock Options",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Index Futures",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Index Options",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Stock Futures",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Holding Period",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Intraday",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Swing",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Short Term",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Long Term",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Source",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Pdf",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Telegram",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Twitter",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Advanced Filters",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Clear filters",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Apply",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Scrim",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="E2E Only Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+        <listener class-name="com.automation.listeners.DebugListener"/>
+        <listener class-name="com.automation.listeners.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <test name="E2E No-Auth">
+        <classes>
+            <class name="com.automation.tests.e2e.AppLaunchTest"/>
+            <class name="com.automation.tests.e2e.OnboardingTest"/>
+            <class name="com.automation.tests.e2e.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="E2E With-Auth">
+        <classes>
+            <class name="com.automation.tests.e2e.DashboardTest"/>
+            <class name="com.automation.tests.e2e.ProfileTest"/>
+            <class name="com.automation.tests.e2e.NotificationsTest"/>
+            <class name="com.automation.tests.e2e.SearchTest"/>
+            <class name="com.automation.tests.e2e.StockDetailAndSmokeTest"/>
+            <class name="com.automation.tests.e2e.ProfileAndValidationTest"/>
+            <class name="com.automation.tests.e2e.TradesExtendedTest"/>
+            <class name="com.automation.tests.e2e.NewsOpinionsAdvisorsExtendedTest"/>
+            <class name="com.automation.tests.e2e.NotificationsSearchAccountExtendedTest"/>
+            <class name="com.automation.tests.e2e.EdgeCasesAndSmokeTest"/>
+            <class name="com.automation.tests.e2e.AccountTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Element Discovery Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+        <listener class-name="com.automation.listeners.DebugListener"/>
+    </listeners>
+    <test name="Element Discovery">
+        <classes>
+            <class name="com.automation.tests.positive.DiscoverElementsTest"/>
+        </classes>
+    </test>
+</suite>

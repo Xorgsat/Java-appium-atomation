@@ -1,0 +1,80 @@
+---
+description: Always use Appium MCP for mobile test cases; no standalone Appium setup unless requested
+alwaysApply: true
+---
+
+# Always Use Appium MCP for Mobile Test Cases
+
+Ensure that all Android and iOS mobile automation test cases use the connected Appium MCP server (**appium-mcp**). The MCP server is already running and connected. Do **NOT** generate standalone Appium setup code unless explicitly requested.
+
+---
+
+## When to Use Appium MCP
+
+Whenever a test case involves:
+
+- Android or iOS
+- Mobile app automation
+- Emulator/device interaction
+- Appium
+- Mobile UI validation
+- Element inspection on device
+
+**ALWAYS** use the connected **appium-mcp** server tools.
+
+---
+
+## Use MCP Tools For
+
+- Launching apps
+- Inspecting elements
+- Finding locators
+- Performing clicks, scrolls, input
+- Capturing screenshots
+- Getting page source
+- Verifying UI elements
+- Device interaction
+
+---
+
+## Do NOT
+
+- Generate raw Appium driver setup unless specifically requested
+- Suggest installing Appium again
+- Suggest local server setup
+- Assume Appium is not running
+
+---
+
+## Assumptions
+
+- Emulator is already running
+- Device is connected
+- **appium-mcp** server is active
+- Desired capabilities are configured
+
+---
+
+## Test Case Guidelines
+
+- Prefer reusable functions
+- Use proper waits
+- Avoid XPath unless no alternative exists
+- Prefer **accessibility id**, **id**, or **content-desc** first
+- Follow Page Object Model if project structure supports it
+
+---
+
+## When a Test Fails
+
+1. Use MCP to capture screenshot
+2. Dump page source
+3. Inspect element hierarchy
+4. Suggest locator improvements
+5. Retry using robust wait strategies
+
+---
+
+## Priority
+
+**Stability > Speed > Short Code**

@@ -1,0 +1,18 @@
+[
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_001_shouldPreventXSSViaScriptTags", "timestamp": "1771932638302", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_001_shouldPreventXSSViaScriptTags", "timestamp": "1771932638307", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_002_shouldSanitizeHTMLEntitiesInDisplay", "timestamp": "1771932638314", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_002_shouldSanitizeHTMLEntitiesInDisplay", "timestamp": "1771932638320", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_003_shouldPreventSQLInjection", "timestamp": "1771932638327", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_003_shouldPreventSQLInjection", "timestamp": "1771932638334", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_004_shouldPreventPathTraversal", "timestamp": "1771932638343", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_004_shouldPreventPathTraversal", "timestamp": "1771932638349", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_005_shouldPreventCommandInjection", "timestamp": "1771932638358", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_005_shouldPreventCommandInjection", "timestamp": "1771932638365", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_006_shouldMaintainSessionIntegrity", "timestamp": "1771932638374", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_006_shouldMaintainSessionIntegrity", "timestamp": "1771932638381", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_007_shouldNotExposeSensitiveDataInPageSource", "timestamp": "1771932638389", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_007_shouldNotExposeSensitiveDataInPageSource", "timestamp": "1771932638396", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_008_shouldHandleExtremelyLargeInputWithoutCrash", "timestamp": "1771932638404", "previousScreen": "unknown"},
+  {"event": "APP_CRASH", "testName": "PenetrationTest_SEC_008_shouldHandleExtremelyLargeInputWithoutCrash", "timestamp": "1771932638410", "previousScreen": "unknown"}
+]

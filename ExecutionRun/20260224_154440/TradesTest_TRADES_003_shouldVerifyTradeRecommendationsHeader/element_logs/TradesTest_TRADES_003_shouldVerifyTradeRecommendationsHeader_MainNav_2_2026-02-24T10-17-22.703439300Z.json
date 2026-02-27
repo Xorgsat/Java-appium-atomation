@@ -1,0 +1,565 @@
+{
+  "testName": "TradesTest_TRADES_003_shouldVerifyTradeRecommendationsHeader",
+  "screenName": "MainNav",
+  "timestamp": "2026-02-24T10-17-22.703439300Z",
+  "elements": [
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "main_screen",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "trade_screen",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Trade Recommendations&#10;Tab 1 of 2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Trade Alerts&#10;4&#10;Tab 2 of 2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "EditText",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Filters&#10;2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "All",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Open",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Closed",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Relevant",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Recent",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "BUY&#10;Near Entry Zone&#10;IOC&#10;LTP:&#10; ₹180.48&#10;Target 2: ₹192.00&#10;Intraday",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "R:R = 1:1.5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "By: &#10;systematixgroup",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "BUY&#10;Near Entry Zone&#10;IOC&#10;LTP:&#10; ₹180.51&#10;Target 1: ₹186.00&#10;Swing&#10;Avg: +0.4%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "R:R = 1:0.7",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "By: &#10;systematixgroup",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Analyst Streak:",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "HorizontalScrollView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "2.2%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "1.3%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "0.8%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "3.1%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "2.9%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "2.5%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "See Trade Details&gt;&gt;",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "How to find best trades in Saras App?&#10;Watch this quick video &amp; trade better",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "BUY&#10;Near Entry Zone&#10;GMRAIRPORT 30 MAR FUT&#10;LTP:&#10; ₹102.67&#10;Target: ₹108.00&#10;Swing&#10;Avg: +0.3%",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "R:R = 1:2.0",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "By: &#10;jainamresearch",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Trades&#10;Tab 1 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Trending&#10;Tab 2 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "News&#10;Tab 3 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Opinions&#10;Tab 4 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Advisors&#10;Tab 5 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    }
+  ]
+}

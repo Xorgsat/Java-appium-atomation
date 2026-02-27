@@ -1,0 +1,72 @@
+Test: AppLaunchTest#E2E_004_firstScreenShowsWelcomeOrLoading
+Time: 2026-02-26 12:03:03.388
+
+Exception: java.lang.RuntimeException
+Message: Session/instrumentation dead - app or Appium may need restart: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [2c28b196-576e-4e6c-b9ec-e532ffef016c, findElement {using=accessibility id, value=English}]
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:/Users/Abcom/Downloads/ap..., appium:appActivity: com.finosauras.finosauras.M..., appium:appPackage: com.finosauras.finosauras, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000, app: C:/Users/Abcom/Downloads/ap..., autoGrantPermissions: true, automationName: UiAutomator2, deviceName: Android Emulator, disableWindowAnimation: false, newCommandTimeout: 300, noReset: false, platformName: ANDROID, snapshotMaxDepth: 62, w3cAction: true}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1344x2992, appium:deviceUDID: emulator-5554, appium:disableWindowAnimation: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 300, appium:noReset: false, appium:pixelRatio: 3, appium:platformVersion: 16, appium:snapshotMaxDepth: 62, appium:statBarHeight: 156, appium:takesScreenshot: true, appium:viewportRect: {height: 2836, left: 0, top: 156, width: 1344}, appium:w3cAction: true, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 2c28b196-576e-4e6c-b9ec-e532ffef016c
+
+Stack trace:
+java.lang.RuntimeException: Session/instrumentation dead - app or Appium may need restart: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [2c28b196-576e-4e6c-b9ec-e532ffef016c, findElement {using=accessibility id, value=English}]
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:/Users/Abcom/Downloads/ap..., appium:appActivity: com.finosauras.finosauras.M..., appium:appPackage: com.finosauras.finosauras, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000, app: C:/Users/Abcom/Downloads/ap..., autoGrantPermissions: true, automationName: UiAutomator2, deviceName: Android Emulator, disableWindowAnimation: false, newCommandTimeout: 300, noReset: false, platformName: ANDROID, snapshotMaxDepth: 62, w3cAction: true}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1344x2992, appium:deviceUDID: emulator-5554, appium:disableWindowAnimation: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 300, appium:noReset: false, appium:pixelRatio: 3, appium:platformVersion: 16, appium:snapshotMaxDepth: 62, appium:statBarHeight: 156, appium:takesScreenshot: true, appium:viewportRect: {height: 2836, left: 0, top: 156, width: 1344}, appium:w3cAction: true, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 2c28b196-576e-4e6c-b9ec-e532ffef016c
+	at com.automation.helpers.Actions.isDisplayed(Actions.java:380)
+	at com.automation.tests.e2e.AppLaunchTest.isAppScreenVisible(AppLaunchTest.java:37)
+	at com.automation.tests.e2e.AppLaunchTest.E2E_004_firstScreenShowsWelcomeOrLoading(AppLaunchTest.java:30)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.InvokeMethodRunnable.runOne(InvokeMethodRunnable.java:47)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:76)
+	at org.testng.internal.invokers.InvokeMethodRunnable.call(InvokeMethodRunnable.java:11)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: org.openqa.selenium.WebDriverException: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [2c28b196-576e-4e6c-b9ec-e532ffef016c, findElement {using=accessibility id, value=English}]
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:/Users/Abcom/Downloads/ap..., appium:appActivity: com.finosauras.finosauras.M..., appium:appPackage: com.finosauras.finosauras, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000, app: C:/Users/Abcom/Downloads/ap..., autoGrantPermissions: true, automationName: UiAutomator2, deviceName: Android Emulator, disableWindowAnimation: false, newCommandTimeout: 300, noReset: false, platformName: ANDROID, snapshotMaxDepth: 62, w3cAction: true}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1344x2992, appium:deviceUDID: emulator-5554, appium:disableWindowAnimation: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 300, appium:noReset: false, appium:pixelRatio: 3, appium:platformVersion: 16, appium:snapshotMaxDepth: 62, appium:statBarHeight: 156, appium:takesScreenshot: true, appium:viewportRect: {height: 2836, left: 0, top: 156, width: 1344}, appium:w3cAction: true, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 2c28b196-576e-4e6c-b9ec-e532ffef016c
+	at jdk.internal.reflect.GeneratedConstructorAccessor10.newInstance(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:190)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at com.automation.helpers.Actions.isDisplayed(Actions.java:374)
+	... 14 more
+
+
+Page source: capture failed - 'GET /session/2c28b196-576e-4e6c-b9ec-e532ffef016c/source' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Build info: version: '4.19.1', revision: 'abe0ee07dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [2c28b196-576e-4e6c-b9ec-e532ffef016c, getPageSource {}]
+Capabilities {appium:adbExecTimeout: 60000, appium:app: C:/Users/Abcom/Downloads/ap..., appium:appActivity: com.finosauras.finosauras.M..., appium:appPackage: com.finosauras.finosauras, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 60000, app: C:/Users/Abcom/Downloads/ap..., autoGrantPermissions: true, automationName: UiAutomator2, deviceName: Android Emulator, disableWindowAnimation: false, newCommandTimeout: 300, noReset: false, platformName: ANDROID, snapshotMaxDepth: 62, w3cAction: true}, appium:deviceApiLevel: 36, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1344x2992, appium:deviceUDID: emulator-5554, appium:disableWindowAnimation: false, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 300, appium:noReset: false, appium:pixelRatio: 3, appium:platformVersion: 16, appium:snapshotMaxDepth: 62, appium:statBarHeight: 156, appium:takesScreenshot: true, appium:viewportRect: {height: 2836, left: 0, top: 156, width: 1344}, appium:w3cAction: true, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
+Session ID: 2c28b196-576e-4e6c-b9ec-e532ffef016c
+
+Screenshot: failed

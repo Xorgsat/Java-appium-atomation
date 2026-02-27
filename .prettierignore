@@ -1,0 +1,8 @@
+target/
+.mvn/
+*.md
+docs/
+flutter_v3_ui/
+screenshots/
+element_dumps/
+mochawesome-report/

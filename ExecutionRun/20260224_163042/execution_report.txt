@@ -1,0 +1,39 @@
+========================================
+DIAGNOSTIC EXECUTION REPORT
+========================================
+
+Run ID: 20260224_163042
+Run start: 2026-02-24T11:13:00.579998600Z
+
+1. Total tests executed: 8
+2. Passed: 0
+3. Failed: 0
+4. Skipped: 8
+
+5. Total unique screens discovered: 0
+6. Total unique elements discovered: 0
+
+7. Screens with highest element count:
+
+8. Screens visited most:
+
+9. Crash count: 16
+10. Unknown screen occurrences: 0
+
+--- Execution order ---
+1771931580596 | START | PenetrationTest_SEC_001_shouldPreventXSSViaScriptTags
+1771931580606 | SKIP | PenetrationTest_SEC_001_shouldPreventXSSViaScriptTags
+1771931580618 | START | PenetrationTest_SEC_002_shouldSanitizeHTMLEntitiesInDisplay
+1771931580627 | SKIP | PenetrationTest_SEC_002_shouldSanitizeHTMLEntitiesInDisplay
+1771931580639 | START | PenetrationTest_SEC_003_shouldPreventSQLInjection
+1771931580647 | SKIP | PenetrationTest_SEC_003_shouldPreventSQLInjection
+1771931580655 | START | PenetrationTest_SEC_004_shouldPreventPathTraversal
+1771931580664 | SKIP | PenetrationTest_SEC_004_shouldPreventPathTraversal
+1771931580677 | START | PenetrationTest_SEC_005_shouldPreventCommandInjection
+1771931580691 | SKIP | PenetrationTest_SEC_005_shouldPreventCommandInjection
+1771931580701 | START | PenetrationTest_SEC_006_shouldMaintainSessionIntegrity
+1771931580733 | SKIP | PenetrationTest_SEC_006_shouldMaintainSessionIntegrity
+1771931580740 | START | PenetrationTest_SEC_007_shouldNotExposeSensitiveDataInPageSource
+1771931580750 | SKIP | PenetrationTest_SEC_007_shouldNotExposeSensitiveDataInPageSource
+1771931580759 | START | PenetrationTest_SEC_008_shouldHandleExtremelyLargeInputWithoutCrash
+1771931580767 | SKIP | PenetrationTest_SEC_008_shouldHandleExtremelyLargeInputWithoutCrash

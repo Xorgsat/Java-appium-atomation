@@ -1,0 +1,12 @@
+{
+  "runId": "20260224_154440",
+  "runStartTimestamp": "2026-02-24T11:13:00.846119900Z",
+  "totalTestsExecuted": 8,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 8,
+  "totalUniqueScreens": 0,
+  "totalUniqueElements": 0,
+  "crashCount": 16,
+  "unknownScreenOccurrences": 0
+}

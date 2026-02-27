@@ -1,0 +1,12 @@
+---
+description: Do not suggest or ask for git commits; project has no GitHub
+alwaysApply: true
+---
+
+# No Git Commits
+
+- **Do not** suggest committing changes, running `git commit`, or pushing to a remote.
+- **Do not** ask "Would you like me to commit these changes?" or similar.
+- This project does not use GitHub (or any remote git workflow). Assume the user manages version control locally or not at all.
+
+When you finish edits, skip any commit-related suggestions and simply summarize what was done.

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Full diagnostic run: do NOT skip failing tests; continue execution; capture elements + screenshot per test -->
+<suite name="Diagnostic Full Suite" verbose="1" time-out="360000">
+
+    <listeners>
+        <listener class-name="com.automation.listeners.DiagnosticListener"/>
+        <listener class-name="com.automation.listeners.DebugListener"/>
+        <listener class-name="com.automation.listeners.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <test name="Trades Tab">
+        <classes>
+            <class name="com.automation.tests.positive.TradesTest"/>
+        </classes>
+    </test>
+    <test name="Market Tab">
+        <classes>
+            <class name="com.automation.tests.positive.MarketTest"/>
+        </classes>
+    </test>
+    <test name="News Tab">
+        <classes>
+            <class name="com.automation.tests.positive.NewsTest"/>
+        </classes>
+    </test>
+    <test name="Opinion Tab">
+        <classes>
+            <class name="com.automation.tests.positive.OpinionTest"/>
+        </classes>
+    </test>
+    <test name="Advisors Tab">
+        <classes>
+            <class name="com.automation.tests.positive.AdvisorsTest"/>
+        </classes>
+    </test>
+    <test name="E2E App Launch">
+        <classes>
+            <class name="com.automation.tests.e2e.AppLaunchTest"/>
+        </classes>
+    </test>
+    <test name="E2E Onboarding">
+        <classes>
+            <class name="com.automation.tests.e2e.OnboardingTest"/>
+        </classes>
+    </test>
+    <test name="E2E Login">
+        <classes>
+            <class name="com.automation.tests.e2e.LoginTest"/>
+        </classes>
+    </test>
+    <test name="E2E Dashboard">
+        <classes>
+            <class name="com.automation.tests.e2e.DashboardTest"/>
+        </classes>
+    </test>
+    <test name="E2E Profile">
+        <classes>
+            <class name="com.automation.tests.e2e.ProfileTest"/>
+        </classes>
+    </test>
+    <test name="E2E Notifications">
+        <classes>
+            <class name="com.automation.tests.e2e.NotificationsTest"/>
+        </classes>
+    </test>
+    <test name="E2E Search">
+        <classes>
+            <class name="com.automation.tests.e2e.SearchTest"/>
+        </classes>
+    </test>
+    <test name="E2E Stock Detail and Smoke">
+        <classes>
+            <class name="com.automation.tests.e2e.StockDetailAndSmokeTest"/>
+        </classes>
+    </test>
+    <test name="E2E Profile and Validation">
+        <classes>
+            <class name="com.automation.tests.e2e.ProfileAndValidationTest"/>
+        </classes>
+    </test>
+    <test name="E2E Trades Extended">
+        <classes>
+            <class name="com.automation.tests.e2e.TradesExtendedTest"/>
+        </classes>
+    </test>
+    <test name="E2E News Opinions Advisors Extended">
+        <classes>
+            <class name="com.automation.tests.e2e.NewsOpinionsAdvisorsExtendedTest"/>
+        </classes>
+    </test>
+    <test name="E2E Notifications Search Account Extended">
+        <classes>
+            <class name="com.automation.tests.e2e.NotificationsSearchAccountExtendedTest"/>
+        </classes>
+    </test>
+    <test name="E2E Edge Cases and Smoke">
+        <classes>
+            <class name="com.automation.tests.e2e.EdgeCasesAndSmokeTest"/>
+        </classes>
+    </test>
+    <test name="E2E Interact All Elements">
+        <classes>
+            <class name="com.automation.tests.e2e.InteractAllElementsTest"/>
+        </classes>
+    </test>
+    <test name="E2E Account">
+        <classes>
+            <class name="com.automation.tests.e2e.AccountTest"/>
+        </classes>
+    </test>
+    <test name="Negative Error Handling">
+        <classes>
+            <class name="com.automation.tests.negative.ErrorHandlingTest"/>
+        </classes>
+    </test>
+    <test name="Negative Input Validation">
+        <classes>
+            <class name="com.automation.tests.negative.InputValidationTest"/>
+        </classes>
+    </test>
+    <test name="Negative Advanced">
+        <classes>
+            <class name="com.automation.tests.negative.AdvancedNegativeScenariosTest"/>
+        </classes>
+    </test>
+    <test name="Security Data Protection">
+        <classes>
+            <class name="com.automation.tests.security.DataProtectionTest"/>
+        </classes>
+    </test>
+    <test name="Security Penetration">
+        <classes>
+            <class name="com.automation.tests.security.PenetrationTest"/>
+        </classes>
+    </test>
+</suite>

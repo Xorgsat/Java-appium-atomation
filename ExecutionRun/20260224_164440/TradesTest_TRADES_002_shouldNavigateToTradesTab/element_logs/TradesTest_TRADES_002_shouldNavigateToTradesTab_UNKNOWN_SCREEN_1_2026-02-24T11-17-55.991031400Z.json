@@ -1,0 +1,178 @@
+{
+  "testName": "TradesTest_TRADES_002_shouldNavigateToTradesTab",
+  "screenName": "UNKNOWN_SCREEN",
+  "timestamp": "2026-02-24T11-17-55.991031400Z",
+  "elements": [
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "Button",
+      "text": "",
+      "accessibilityId": "By proceeding, you agree with Saras's TnC&#10;Get OTP&#10;Get OTP",
+      "resourceId": "login_screen",
+      "enabled": true,
+      "displayed": false,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Enter your mobile number&#10;Enter your mobile number",
+      "resourceId": "login_text_title",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "EditText",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "login_input_phone",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "+91",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "EditText",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "1100+ smart investors joined today&#10;&#127881;&#10;1100+ smart investors joined today",
+      "resourceId": "login_text_join_today",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "By proceeding, you agree with Saras's",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": " TnC",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": true
+    },
+    {
+      "type": "Button",
+      "text": "",
+      "accessibilityId": "Get OTP",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": false,
+      "clickable": true
+    }
+  ]
+}

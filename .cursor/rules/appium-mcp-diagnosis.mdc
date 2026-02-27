@@ -1,0 +1,22 @@
+---
+description: Use Appium MCP to diagnose mobile automation issues (stuck screens, skipped tests, element not found) before changing code
+alwaysApply: true
+---
+
+# Diagnose Mobile Automation Issues with Appium MCP
+
+When diagnosing mobile automation issues (stuck screens, skipped tests, element not found), **always** use the Appium MCP server to diagnose:
+
+1. Create or use existing session
+2. Get page source and screenshot
+3. Inspect element hierarchy and locators
+4. Then make code changes
+
+**Prefer MCP for diagnosis over guessing from code alone.**
+
+## Session stability (app launching and closing / instrumentation crashes)
+
+- **Create session with `noReset: true`** in capabilities so the app is not reinstalled each time; this reduces "instrumentation process is not running" and repeated launch/close.
+- **Only one session at a time**: Run either MCP or Java tests against the same Appium server/device, not both; otherwise the app can appear to launch and close when the other session takes over.
+- If MCP returns "instrumentation process is not running": call **delete_session**, then **create_session** again (with `noReset: true`). Retry once if needed.
+- For Java runs: set env **NO_RESET=true** or **MCP_MODE=true** (or `-DnoReset=true`) to use noReset and improve stability when the issue is continuous.

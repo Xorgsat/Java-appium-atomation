@@ -1,0 +1,439 @@
+{
+  "testName": "TradesTest_TRADES_023_shouldResetToAll",
+  "screenName": "MainNav",
+  "timestamp": "2026-02-24T10-18-54.933461600Z",
+  "elements": [
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "FrameLayout",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "main_screen",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "trade_screen",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Trade Recommendations&#10;Tab 1 of 2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Trade Alerts&#10;4&#10;Tab 2 of 2",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "EditText",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Filters&#10;3",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "All",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Open",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Closed",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Relevant",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "Recent",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Loss: ₹-35.40&#10;Return: -63.90%&#10;Closed&#10;NIFTY 24 FEB 25400 CE&#10;Entry Price: &#10;₹55.40&#10;Stoploss: &#10;₹20.00&#10;Intraday",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "By: &#10;Lakshmishree",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Loss: ₹-22.15&#10;Return: -71.11%&#10;Closed&#10;NIFTY 24 FEB 25400 PE&#10;Entry Price: &#10;₹31.15&#10;Stoploss: &#10;₹9.00&#10;Swing",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "By: &#10;icms1",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "How to find best trades in Saras App?&#10;Watch this quick video &amp; trade better",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Loss: ₹-25.55&#10;Return: -63.01%&#10;Closed&#10;NIFTY 24 FEB 25400 CE&#10;Entry Price: &#10;₹40.55&#10;Stoploss: &#10;₹15.00&#10;Intraday",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "By: &#10;prudentbroking",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "View",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": false
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Trades&#10;Tab 1 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Trending&#10;Tab 2 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "News&#10;Tab 3 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Opinions&#10;Tab 4 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "Advisors&#10;Tab 5 of 5",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    },
+    {
+      "type": "ImageView",
+      "text": "",
+      "accessibilityId": "",
+      "resourceId": "",
+      "enabled": true,
+      "displayed": true,
+      "clickable": true
+    }
+  ]
+}

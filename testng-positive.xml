@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- time-out: max ms per test/config method. Setup (login+OTP+dashboard) can take 4–5 min on Flutter/emulator, so 6 min. -->
+<suite name="Positive Tests Suite" verbose="1" time-out="360000">
+
+    <!-- Global Listeners: ExtentReports, debug (failure capture, step logs), global retry for flaky tests -->
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+        <listener class-name="com.automation.listeners.DebugListener"/>
+        <listener class-name="com.automation.listeners.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <!-- Pre-flight: fail fast if Appium/device not ready (runs first) -->
+    <test name="Pre-flight">
+        <classes>
+            <class name="com.automation.tests.PreFlightCheck"/>
+        </classes>
+    </test>
+    <!-- Trades Tab -->
+    <test name="Trades Tab">
+        <classes>
+            <class name="com.automation.tests.positive.TradesTest"/>
+        </classes>
+    </test>
+
+    <!-- Market Tab -->
+    <test name="Market Tab">
+        <classes>
+            <class name="com.automation.tests.positive.MarketTest"/>
+        </classes>
+    </test>
+
+    <!-- News Tab -->
+    <test name="News Tab">
+        <classes>
+            <class name="com.automation.tests.positive.NewsTest"/>
+        </classes>
+    </test>
+
+    <!-- Opinion Tab -->
+    <test name="Opinion Tab">
+        <classes>
+            <class name="com.automation.tests.positive.OpinionTest"/>
+        </classes>
+    </test>
+
+    <!-- Advisors Tab -->
+    <test name="Advisors Tab">
+        <classes>
+            <class name="com.automation.tests.positive.AdvisorsTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: App Launch (no auth) -->
+    <test name="E2E App Launch">
+        <classes>
+            <class name="com.automation.tests.e2e.AppLaunchTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Onboarding (no auth) -->
+    <test name="E2E Onboarding">
+        <classes>
+            <class name="com.automation.tests.e2e.OnboardingTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Login (no auth) -->
+    <test name="E2E Login">
+        <classes>
+            <class name="com.automation.tests.e2e.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Dashboard (with auth) -->
+    <test name="E2E Dashboard">
+        <classes>
+            <class name="com.automation.tests.e2e.DashboardTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Profile (E2E-066–081) -->
+    <test name="E2E Profile">
+        <classes>
+            <class name="com.automation.tests.e2e.ProfileTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Notifications (with auth) -->
+    <test name="E2E Notifications">
+        <classes>
+            <class name="com.automation.tests.e2e.NotificationsTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Search (with auth) -->
+    <test name="E2E Search">
+        <classes>
+            <class name="com.automation.tests.e2e.SearchTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Stock detail + Smoke + full flow (E2E-219 to 263) -->
+    <test name="E2E Stock Detail and Smoke">
+        <classes>
+            <class name="com.automation.tests.e2e.StockDetailAndSmokeTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Profile + Validation + Trades extended (E2E-241, 242, 277, 279, 301) -->
+    <test name="E2E Profile and Validation">
+        <classes>
+            <class name="com.automation.tests.e2e.ProfileAndValidationTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Trades extended + Market extended (E2E-303 to 329) -->
+    <test name="E2E Trades and Market Extended">
+        <classes>
+            <class name="com.automation.tests.e2e.TradesExtendedTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: News, Opinions, Advisors extended (E2E-331 to 359) -->
+    <test name="E2E News Opinions Advisors Extended">
+        <classes>
+            <class name="com.automation.tests.e2e.NewsOpinionsAdvisorsExtendedTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Notifications/Search/Account extended (E2E-217, 218, 374, 379, 384) -->
+    <test name="E2E Notifications Search Account Extended">
+        <classes>
+            <class name="com.automation.tests.e2e.NotificationsSearchAccountExtendedTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Edge cases + Smoke (E2E-405 to 468) -->
+    <test name="E2E Edge Cases and Smoke">
+        <classes>
+            <class name="com.automation.tests.e2e.EdgeCasesAndSmokeTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Interact all elements (notifications per tab, watchlist, set alert dismiss, Account menu, dropdowns, subtabs) -->
+    <test name="E2E Interact All Elements">
+        <classes>
+            <class name="com.automation.tests.e2e.InteractAllElementsTest"/>
+        </classes>
+    </test>
+
+    <!-- E2E: Account & Logout (with auth; runs last - performs logout and re-login) -->
+    <test name="E2E Account">
+        <classes>
+            <class name="com.automation.tests.e2e.AccountTest"/>
+        </classes>
+    </test>
+
+    <!-- Element Discovery: run separately via -Dsuite=testng-discovery.xml to avoid duplicating tab flows -->
+
+</suite>

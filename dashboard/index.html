@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Test Run Dashboard</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --surface: #1a1a1f;
+      --border: #2a2a32;
+      --text: #e4e4e7;
+      --text-muted: #a1a1aa;
+      --pass: #22c55e;
+      --fail: #ef4444;
+      --skip: #eab308;
+      --accent: #6366f1;
+      --font: 'JetBrains Mono', 'SF Mono', 'Consolas', monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0; font-size: 1.5rem; font-weight: 600; }
+    .summary-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      text-align: center;
+    }
+    .card .value { font-size: 1.75rem; font-weight: 700; }
+    .card.passed .value { color: var(--pass); }
+    .card.failed .value { color: var(--fail); }
+    .card.skipped .value { color: var(--skip); }
+    .card .label { color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; margin-top: 4px; }
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .filters button {
+      font-family: inherit;
+      padding: 8px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .filters button:hover { background: var(--border); }
+    .filters button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: var(--text-muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(99, 102, 241, 0.06); }
+    .status { font-weight: 600; text-transform: uppercase; font-size: 0.75rem; }
+    .status.pass { color: var(--pass); }
+    .status.fail { color: var(--fail); }
+    .status.skip { color: var(--skip); }
+    .reason {
+      max-width: 480px;
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .reason.expandable { cursor: pointer; }
+    .load-msg { padding: 48px 24px; text-align: center; color: var(--text-muted); }
+    .load-msg.error { color: var(--fail); }
+    .class-name { color: var(--text-muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Test Run Dashboard</h1>
+      <span class="class-name" id="source-info"></span>
+    </header>
+    <div id="content">
+      <div class="load-msg" id="load-msg">Loading report…</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const content = document.getElementById('content');
+      const sourceInfo = document.getElementById('source-info');
+
+      function render(data) {
+        const { summary, tests } = data;
+        sourceInfo.textContent = data.generatedFrom ? `From: ${data.generatedFrom}` : '';
+
+        const filterState = { pass: true, fail: true, skip: true };
+        function filtered() {
+          return tests.filter(t => filterState[t.status]);
+        }
+
+        const html = `
+          <div class="summary-cards">
+            <div class="card"><div class="value">${summary.total}</div><div class="label">Total</div></div>
+            <div class="card passed"><div class="value">${summary.passed}</div><div class="label">Passed</div></div>
+            <div class="card failed"><div class="value">${summary.failed}</div><div class="label">Failed</div></div>
+            <div class="card skipped"><div class="value">${summary.skipped}</div><div class="label">Skipped</div></div>
+            <div class="card"><div class="value">${summary.duration}s</div><div class="label">Duration</div></div>
+          </div>
+          <div class="filters">
+            <button type="button" class="filter-btn active" data-status="pass">Passed</button>
+            <button type="button" class="filter-btn active" data-status="fail">Failed</button>
+            <button type="button" class="filter-btn active" data-status="skip">Skipped</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Status</th><th>Test</th><th>Class</th><th>Time (s)</th><th>Failure reason</th></tr>
+              </thead>
+              <tbody id="tbody"></tbody>
+            </table>
+          </div>
+        `;
+        content.innerHTML = html;
+
+        const tbody = document.getElementById('tbody');
+        const filterBtns = content.querySelectorAll('.filter-btn');
+
+        function escapeHtml(s) {
+          if (s == null) return '';
+          const div = document.createElement('div');
+          div.textContent = s;
+          return div.innerHTML;
+        }
+
+        function renderRows() {
+          const list = filtered();
+          tbody.innerHTML = list.map(t => {
+            const reason = t.failureReason ? escapeHtml(t.failureReason) : '';
+            const reasonClass = reason && reason.length > 120 ? 'reason expandable' : 'reason';
+            const shortClass = t.class.split('.').pop() || t.class;
+            return `
+              <tr>
+                <td><span class="status ${t.status}">${t.status}</span></td>
+                <td>${escapeHtml(t.name)}</td>
+                <td><span class="class-name">${escapeHtml(shortClass)}</span></td>
+                <td>${t.duration}</td>
+                <td><div class="${reasonClass}" title="${escapeHtml(reason)}" data-full="${escapeHtml((t.failureDetail || t.failureReason || '').substring(0, 2000))}">${reason || '—'}</div></td>
+              </tr>
+            `;
+          }).join('');
+
+          tbody.querySelectorAll('.reason.expandable').forEach(el => {
+            el.addEventListener('click', () => {
+              const full = el.getAttribute('data-full') || el.textContent;
+              if (full && (confirm(full + '\n\nCopy to clipboard?') || true)) {
+                try { navigator.clipboard.writeText(el.getAttribute('data-full') || el.textContent); } catch (_) {}
+              }
+            });
+          });
+        }
+
+        filterBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const status = btn.getAttribute('data-status');
+            filterState[status] = !filterState[status];
+            btn.classList.toggle('active', filterState[status]);
+            renderRows();
+          });
+        });
+
+        renderRows();
+      }
+
+      if (window.REPORT_DATA) {
+        render(window.REPORT_DATA);
+        return;
+      }
+      fetch('report.json')
+        .then(r => { if (!r.ok) throw new Error(r.statusText); return r.json(); })
+        .then(render)
+        .catch(err => {
+          document.getElementById('load-msg').textContent = 'No report found. Run tests then: python dashboard/generate_report.py';
+          document.getElementById('load-msg').className = 'load-msg error';
+        });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Negative tests only: Error Handling, Input Validation, Advanced Negative Scenarios -->
+<suite name="Negative Tests Suite" verbose="1">
+
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+        <listener class-name="com.automation.listeners.DebugListener"/>
+        <listener class-name="com.automation.listeners.RetryAnnotationTransformer"/>
+    </listeners>
+
+    <test name="Negative - Error Handling">
+        <classes>
+            <class name="com.automation.tests.negative.ErrorHandlingTest"/>
+        </classes>
+    </test>
+
+    <test name="Negative - Input Validation">
+        <classes>
+            <class name="com.automation.tests.negative.InputValidationTest"/>
+        </classes>
+    </test>
+
+    <test name="Negative - Advanced Scenarios">
+        <classes>
+            <class name="com.automation.tests.negative.AdvancedNegativeScenariosTest"/>
+        </classes>
+    </test>
+</suite>
